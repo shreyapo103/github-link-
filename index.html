@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Shreya Chindarkar Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial;
+        background: #ffffff;
+      }
+
+      /* Universal section box */
+      .section {
+        margin: 20px;
+        border-radius: 40px;
+        padding: 60px 20px;
+        text-align: center;
+        position: relative;
+      }
+
+      /* CLOUDS - simple circles */
+      .cloud {
+        width: 180px;
+        height: 120px;
+        background: white;
+        border-radius: 100%;
+        position: absolute;
+      }
+
+      .cloud.small {
+        width: 120px;
+        height: 80px;
+      }
+
+      /* ---------------- HOME ---------------- */
+      .home {
+        background: linear-gradient(#ef8bcb, #c37bdd);
+        color: white;
+      }
+
+      .home .cloud1 {
+        top: -20px;
+        right: -20px;
+      }
+
+      .home .cloud2 {
+        bottom: -30px;
+        left: -20px;
+      }
+
+      /* Title */
+      .main-title {
+        font-size: 70px;
+        margin-top: 100px;
+      }
+
+      /* Name */
+      .name {
+        margin-top: 20px;
+        font-size: 14px;
+      }
+
+      /* Menu buttons */
+      .menu a {
+        background: white;
+        padding: 10px 30px;
+        border-radius: 25px;
+        margin: 0 15px;
+        display: inline-block;
+        text-decoration: none;
+        color: #ff3ba0;
+        font-size: 18px;
+      }
+
+      /* ---------------- ABOUT ---------------- */
+      .about {
+        background: #c7e3ff;
+        color: #155e8b;
+      }
+
+      .about .cloud1 {
+        top: -20px;
+        right: -20px;
+      }
+
+      .about .cloud2 {
+        bottom: -30px;
+        left: -20px;
+      }
+
+      .about h2 {
+        font-size: 32px;
+      }
+
+      .avatar {
+        width: 220px;
+        margin-top: 20px;
+      }
+
+      .about-text {
+        width: 75%;
+        margin: auto;
+        font-size: 16px;
+        line-height: 26px;
+        margin-top: 20px;
+      }
+
+      /* ---------------- WORK ---------------- */
+      .work {
+        background: #8e3bf4;
+        color: white;
+      }
+
+      .work .cloud1 {
+        top: -20px;
+        right: -20px;
+      }
+
+      .work .cloud2 {
+        bottom: -20px;
+        left: -20px;
+      }
+
+      .project-box {
+        width: 250px;
+        margin: 20px auto;
+        padding: 25px 10px;
+        background: white;
+        border-radius: 40px;
+        color: #8e3bf4;
+      }
+
+      /* ---------------- CONTACT ---------------- */
+      .contact {
+        background: #f3b4d5;
+        color: white;
+      }
+
+      .contact .cloud1 {
+        top: -20px;
+        right: -20px;
+      }
+
+      .contact .cloud2 {
+        bottom: -20px;
+        left: -20px;
+      }
+
+      .contact h2 {
+        font-size: 40px;
+      }
+
+      .contact p {
+        font-size: 18px;
+      }
+    </style>
+
+    <!-- ============= HOME SECTION ============= -->
+    <div class="section home" id="home">
+      <div class="cloud cloud1"></div>
+      <div class="cloud cloud2"></div>
+
+      <h1 class="main-title">Portfolio</h1>
+      <p class="name">Shreya Chindarkar</p>
+
+      <div class="menu">
+        <a href="#resume">resume</a>
+        <a href="#about">about me</a>
+        <a href="#work">my work</a>
+        <a href="#contact">contacts</a>
+      </div>
+    </div>
+
+    <!-- ============= ABOUT SECTION ============= -->
+    <div class="section about" id="about">
+      <div class="cloud cloud1"></div>
+      <div class="cloud cloud2"></div>
+
+      <h2>Hello! I Am Shreyaa</h2>
+
+      <img src="download (1).png" class="avatar" />
+
+      <p class="about-text">
+        A designer who adds drama only to her designs, not her life. I’m a
+        communication design student at Atlas Skilltech University. I treat
+        every project like a tiny universe—full of mood, narrative, chaos, and
+        emotion. I love turning ideas into visuals that feel alive, intentional,
+        and dramatic. I’m still learning, experimenting, messing up—and that’s
+        what makes it fun.
+      </p>
+    </div>
+
+    <!-- ============= WORK SECTION ============= -->
+    <div class="section work" id="work">
+      <div class="cloud cloud1"></div>
+      <div class="cloud cloud2"></div>
+
+      <h1 class="main-title">Portfolio</h1>
+
+      <div class="project-box">
+        <h3>Project 1</h3>
+        <p>BMW 2050: drive to the future</p>
+      </div>
+
+      <div class="project-box">
+        <h3>Project 2</h3>
+        <p>Gali Ka Healthy Tadka</p>
+      </div>
+
+      <div class="project-box">
+        <h3>Project 3</h3>
+        <p>The Designer’s Eye: Card Deck</p>
+      </div>
+    </div>
+
+    <!-- ============= CONTACT SECTION ============= -->
+    <div class="section contact" id="contact">
+      <div class="cloud cloud1"></div>
+      <div class="cloud cloud2"></div>
+
+      <h2>Contact</h2>
+      <p>Email: shreyachindarkar496@gmail.com</p>
+      <p>Phone number: +91 9987913363</p>
+    </div>
+  </body>
+</html>
